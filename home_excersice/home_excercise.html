@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: #d9d9d9;
+            margin: 0;
+            font-family: sans-serif;
+            color: #333;
+        }
+        .container{
+            max-width: 1200px;
+            background: #fff;
+            margin: 16px auto;
+            border-radius: 8px;
+            overflow: hidden; /* bo góc cho cả header/footer */
+            box-shadow: 0 4px 12px rgba(0,0,0,.08); /* theo đề */
+
+        }
+        
+        .header{
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            padding: 16px 24px;
+            border-bottom: 1px solid #eee;
+        }
+        .logo{
+            font-weight: 700;
+            font-size: 24px;
+        }
+        .header-body{
+            list-style: none;
+            display: flex;
+            padding: 0;
+            margin: 0;
+            gap: 16px;
+
+        }
+        nav a{
+            text-decoration: none;
+            font-weight: 300;
+            color: #1f6fd6;
+        }
+
+        .main{
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 24px;
+        }
+
+        h2{
+            font-weight: 700;
+            font-size: 20px;
+        }
+        .product-body{
+            display: flex;
+            gap: 12px;
+            justify-content: space-between;
+           
+        }
+        .product-card{
+            
+            flex: 0 0 30%;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 14px 16px;
+        }
+        .image{
+            display: block;
+            object-fit: cover;
+            width: 100%;
+            aspect-ratio: 16/9;
+        }
+        .card-body{
+            padding: 16px;
+            
+        }
+        h3{
+            font-size: 16px;
+            font-weight: 600;
+        }
+        button{
+            border-radius: 8px;
+            background: #3498db;
+            color: #eee;
+            border: none;
+            padding: 8px 12px;
+        }
+        button :hover{
+            background: #9659b6;
+            border: black;
+        }
+        .footer{
+            text-align: center;
+            border-top: 1px solid #eee;
+            padding: 16px;
+            font-size: 12px;
+            font-weight: 300;
+            
+        }
+            
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">스토어</h1>
+            <nav>
+                <ul class="header-body">
+                    <li><a href="#">홈</a></li>
+                    <li><a href="#">상품</a></li>
+                    <li><a href="#">문의</a></li>
+                </ul>
+            </nav>    
+        </header>
+        <main class="main">
+            <section>
+                <h2 class="name">상품 목록</h2>
+                <div class="product-body">
+                    <article class="product-card">
+                        <img class="image" 
+                        src="..//images/키보드.jpg" 
+                        alt="예쁜 키보드">
+                        <div class="card-body">
+                            <h3>무선 키보드</h3>
+                            <p>저소음 키간과 편리한 연걸을 지원하다</p>
+                            <button>자세히 보기</button>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <img class="image" 
+                        src="..//images/마우스.jpg" 
+                        alt="편리한 마우스">
+                        <div class="card-body">
+                            <h3>인체공학 마우스</h3>
+                            <p>손목 부단을 즐이는 인체공학 디자인이다</p>
+                            <button>자세히 보기</button>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <img class="image" 
+                        src="..//images/거치대.jpg" 
+                        alt="편리한 거치대">
+                        <div class="card-body">
+                            <h3>노트푹 거치대</h3>
+                            <p>높이 조절로 자세를 개선하고 발열을 줄인다.</p>
+                            <button>자세히 보기</button>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <p>&copy; 2025 Mystore. 모든 권리 보유</p>
+        </footer>
+    </div>
+</body>
+
+</html>
